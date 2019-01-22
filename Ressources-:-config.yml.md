@@ -67,7 +67,7 @@ Options:
 
 ***
 
-### Log
+## Log
 You can disable the prefix of message sent by the plugin with config below.
 
 ```YAML
