@@ -1,5 +1,5 @@
 The plugin contains some resources files listed below :
-* [config.yml](Resources-:-config.yml)
+* [config.yml](./Resources-:-config.yml)
 * categories.yml
 * lang-fr_FR.yml
 * lang-en_EN.yml
