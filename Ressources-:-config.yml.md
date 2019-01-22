@@ -1,0 +1,203 @@
+## Language
+
+The plugin has language files, they are stored inside jar and extracted when you define the variable *Lang* inside config.yml.
+
+```YAML
+# Possible values : _lang-fr_FR.yml_ and _lang-en_EN.yml_
+General:
+  Lang: "lang-fr_FR.yml"
+```
+
+_NB : For now the plugin support only french and english but if you want add language don't hesitate to open a pull request with your new language file. You can find available language files [here](https://github.com/EpiCanard/GlobalMarketChest/tree/master/src/main/resources)_
+
+***
+
+## Database connection
+
+Everything needed to connect to database is available in config variable *Connection*.
+For the moment the plugin only support MySQL database, but others will come soon.
+
+```YAML
+Connection:
+  # The url/ip to you access your database server
+  Host: localhost
+  # Port used by your database server
+  Port: 3306
+  # The database name that you have already created
+  Database: my_database
+  # The user you want to use to login
+  User: my_user
+  # The password of the user set above
+  Password: my_password
+  # The prefix you want to user of tables to avoid conflicts with other tables
+  TablePrefix: GMC_
+  # The simultaneous connection always active to reduce time of interface execution
+  SimultaneousConnection: 4
+```
+
+When the server start if they don't exist, the plugin will create 2 tables : *\<prefix>_Auctions* and *\<prefix>_Shops*.
+
+***
+
+## Options
+
+You can configure some features of the server in the config variable *Options*.
+
+```YAML
+Options:
+  # To see auctions that don't have category
+  UncategorizedItems: false
+  # Define if the button MaxInOne in CreateAuction view must be here
+  EnableMaxInOne: true
+  # Define if the button MaxRepeat in CreateAuction view must be here
+  EnableMaxRepeat: true
+  # Default price for new auctions
+  DefaultPrice: 100
+  # Use the price of the last similar auction as price of new auction
+  UseLastPrice: true
+  # Define the maximum auctions by player
+  MaxAuctionByPlayer : 50
+  # Broadcast a message inside the current world when a player buy an auction
+  BroadcastInsideWorld: true
+  # Notify the player everywhere on the server when a player buy one of his auctions
+  NotifyPlayer: true
+  # An auction expire if it is older than NumberDaysExpiration
+  NumberDaysExpiration: 7
+```
+
+***
+
+### Log
+You can disable the prefix of message sent by the plugin with config below.
+
+```YAML
+Logs:
+  # If set to true the prefix [GlobalMarketChest] inside messages will be removed
+  HidePrefix: false
+```
+***
+## Worlds allowed
+
+You can define in which world GlobalShop can be created. If the world in which you are trying to create the GlobalShop is not allowed the shop creation will not be possible.
+
+```YAML
+WorldAllowed:
+  - world
+  - world_the_end
+  - world_nether
+```
+
+***
+
+## Shop link block
+
+When you create a GlobalShop you can choose to link the shop with a block. When players will click on the block it will open the shop as if they had clicked on the sign.
+
+```YAML
+AllowedLinkBlock:
+  - minecraft:ender_chest
+  - minecraft:chest
+```
+
+***
+
+## Price config
+
+When you create an auction you have price ranges. Those ranges can be configure inside *Price* variable. 
+
+```YAML
+Price:
+  # Define if the button "Free" must be place dynamically at the end of the line or at a fixed position
+  DynamicFreePosition: true
+  # All price ranges value, you can have maximum 9 ranges (chest width)
+  Ranges:
+    - 1000
+    - 100
+    - 10
+    - 1
+    - 0.1
+    - 0.01
+  # Items used for price ranges, if there is less items than price ranges the last item will be used to complete
+  Items:
+    - minecraft:emerald_block
+    - minecraft:emerald
+    - minecraft:diamond_block
+    - minecraft:diamond
+    - minecraft:gold_ingot
+    - minecraft:iron_ingot
+    - minecraft:coal
+    - minecraft:redstone
+    - minecraft:lapis_lazuli
+```
+
+***
+
+## Interfaces items
+
+You can configure all items used inside interfaces. Interfaces items are called *Buttons*. Here you can configure the item used and inside language file you can configure the name and the description displayed.
+
+```YAML
+Interfaces:
+  # Warning interface messages are represented by flashing item alternating Background this item
+  Warn: minecraft:red_stained_glass_pane
+  # All others buttons used inside interface are defined here
+  Buttons:
+    Background: minecraft:black_stained_glass_pane
+    NewAuction: minecraft:nether_star
+    CreateAuction: minecraft:nether_star
+    BuyAuction: minecraft:nether_star
+    RenewAuction: minecraft:orange_wool
+    UndoAuction: minecraft:red_wool
+    RenewEveryAuction: minecraft:orange_wool
+    UndoEveryAuction: minecraft:red_wool
+    ExitButton: minecraft:barrier
+    Validate: minecraft:spectral_arrow
+    Return: minecraft:tipped_arrow
+    CreateShop: minecraft:nether_star
+    Money: minecraft:gold_ingot
+    GlobalView: minecraft:enchanted_book
+    Search: minecraft:hopper
+    ViewByCategory: minecraft:compass
+    ViewByPlayer: minecraft:chest
+    ViewByLastCreated: minecraft:apple
+    AuctionSide: minecraft:blue_stained_glass_pane
+    AuctionMiddle: minecraft:stained_glass_pane
+    GlobalShop: minecraft:ender_chest
+    AuctionShop: minecraft:shulker_box
+    AdminShop: minecraft:chest
+    ShopIcon: minecraft:ender_chest
+    EditGroupName: minecraft:blue_stained_glass_pane
+    PreviousPage: minecraft:arrow
+    NextPage: minecraft:arrow
+    NumPage: minecraft:book
+    MaxInOne: minecraft:orange_stained_glass_pane
+    MaxRepeat: minecraft:orange_stained_glass_pane
+    InProgressAuction: minecraft:book
+    ExpiredAuction: minecraft:book
+    SoldAuction: minecraft:book
+    BoughtAuction: minecraft:book
+    CanceledAuction: minecraft:book
+    FreePrice: minecraft:lime_stained_glass_pane
+    CircleSetItem: "minecraft:lime_stained_glass_pane"
+    CircleUnsetItem: "minecraft:blue_stained_glass_pane"
+```
+
+***
+
+## Sign
+
+To create a shop you must use a sign. All configuration about this sign is in variable *Sign*.
+
+``` YAML
+Sign:
+  Appearance:
+    # Config for GobalShop creation
+    GlobalShop:
+      # The text displayed on the sign when shop creation is successful
+      DisplayName: "&a[GlobalShop]"
+      # The item used inside the shop as icon
+      DisplayItem: minecraft:compass
+      # The first line that must write on sign to create shop
+      FirstLineToCreate: "globalshop"
+    # The text displayed on the sign when shop creation failed
+    NotWorkingShopDisplayName : "&c[DisableShop]"
