@@ -63,6 +63,8 @@ Options:
   NotifyPlayer: true
   # An auction expire if it is older than NumberDaysExpiration
   NumberDaysExpiration: 7
+  # Define if the player can create auctions with an item damaged
+  AcceptDamagedItems: false
 ```
 
 ***
@@ -128,6 +130,26 @@ Price:
     - minecraft:coal
     - minecraft:redstone
     - minecraft:lapis_lazuli
+```
+
+***
+
+## Items Blacklist
+
+You can choose which items you don't want them to be sold. This configuration is done in configuration variable `ItemsBlacklist`.
+
+```YAML
+# Items that can't be sold
+ItemsBlacklist:
+  - minecraft:barrier
+  - minecraft:chain_command_block
+  - minecraft:command_block
+  - minecraft:command_block_minecart
+  - minecraft:debug_stick
+  - minecraft:knowledge_book
+  - minecraft:repeating_command_block
+  - minecraft:structure_block
+  - minecraft:structure_void
 ```
 
 ***
