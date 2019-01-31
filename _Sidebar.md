@@ -2,4 +2,4 @@
 * [Permissions](./Permissions)
 * [Resources](./Resources)
   * [Config.yml](./Resources-:-config.yml)
-
+  * [Categories.yml](./Resources-:-categories.yml)
