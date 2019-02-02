@@ -19,3 +19,17 @@ Command: `/globalmarketchest list`\
 Permission: `globalmarketchest.commands.list`
 
 > This command list all globalshop in world.
+***
+## Command: List Detail
+
+Command: `/globalmarketchest list detail`\
+Permission: `globalmarketchest.commands.detail`
+
+> This command show details of shop.
+***
+## Command: List TP
+
+Command: `/globalmarketchest list tp`\
+Permission: `globalmarketchest.commands.tp`
+
+> This command tp player to shop.
