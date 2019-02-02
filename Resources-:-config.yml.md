@@ -1,3 +1,8 @@
+* [Language](##Language)
+* [Database connection](##Database connection)
+* [Options](##Options)
+* [Language](##Language)
+
 ## Language
 
 The plugin has language files, they are stored inside jar and extracted when you define the variable *Lang* inside config.yml.
