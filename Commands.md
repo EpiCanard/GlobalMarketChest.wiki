@@ -30,6 +30,6 @@ Permission: `globalmarketchest.commands.detail`
 ## Command: List TP
 
 Command: `/globalmarketchest list tp`\
-Permission: `globalmarketchest.commands.tp`
+Permission: `globalmarketchest.commands.detail.tp`
 
 > This command tp player to shop.
