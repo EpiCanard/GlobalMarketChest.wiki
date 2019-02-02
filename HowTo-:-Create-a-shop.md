@@ -13,5 +13,4 @@ MAGIC\
 ![link_with_other_shop](https://user-images.githubusercontent.com/29657498/52169704-30febd00-273d-11e9-8ae7-80c03feffc01.png)
 
 ![edit_group_name](https://user-images.githubusercontent.com/29657498/52169706-36f49e00-273d-11e9-8206-2dc19a90164f.png)
-b-a6a5113a7b3e.png)
 
