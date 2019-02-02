@@ -1,11 +1,19 @@
 # Permissions
 
+Here is describe all permissions used inside GlobalMarketChest plugin.
+
+
+**Global permission :**
 ```YAML
-# Can use all commands and shops
+# Can use all plugin features
 globalmarketchest.*
+```
 
-# ==== Global Shop ====
+### Global Shop permissions
 
+In this section you will find all permissions for globalshop actions (create/open shop, buy/sell auctions).
+
+```YAML
 # Can create or use a globalshop
 globalmarketchest.globalshop.*
 
@@ -20,9 +28,13 @@ globalmarketchest.globalshop.createauction
 
 # Can create buy an auction
 globalmarketchest.globalshop.buyauction
+```
 
-# ==== COMMANDS ===
+### Permissions for commands
 
+In this section you will find all permissions for commands (open/list shops, tp to them).
+
+```YAML
 # Can use all commands and shops
 globalmarketchest.commands.*
 
@@ -40,5 +52,16 @@ globalmarketchest.commands.detail.*
 
 # Can be teleport to a specific shop
 globalmarketchest.commands.detail.tp
+```
 
+### Admin permissions
+
+In this section you will find all permissions for admin features.
+
+```YAML
+# Can use all admin features
+globalmarketchest.admin.*
+
+#Can delete any shop
+globalmarketchest.admin.deleteshop
 ```
