@@ -1,4 +1,4 @@
-**Summary:**
+**Summary :**
 * [Language](#language)
 * [Database connection](#database-connection)
 * [Options](#options)
