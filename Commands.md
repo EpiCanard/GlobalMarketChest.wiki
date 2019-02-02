@@ -2,7 +2,9 @@
 All commands support chat auto completion.
 
 ![autocomplete](https://user-images.githubusercontent.com/29657498/52164557-95952a00-26f3-11e9-91fb-c9225fcf7df6.png)
+
 ***
+
 ## Command: Help
 
 Command: `/globalmarketchest help`\
@@ -13,23 +15,51 @@ Permissions: `globalmarketchest.commands`
 ![help](https://user-images.githubusercontent.com/29657498/52164628-98444f00-26f4-11e9-8da6-b421ad1af8b8.png)
 
 ***
+
 ## Command: List
 
 Command: `/globalmarketchest list`\
 Permission: `globalmarketchest.commands.list`
 
-> This command list all globalshop in world.
+> This command list all globalshop that exist. It will list only shop group name. If you want to list physical shops attached to a shop group name use commande `/globalmarketchest list detail <shop>`
+
+If you have the permission to use command `/globalmarketchest open <shop>`, you will have a clickable text **[ Open ]** that will execute the command to open the shop. If you don't have the permission the text will not be present. 
+![list_see_open](https://user-images.githubusercontent.com/29657498/52166632-16fab580-2710-11e9-852e-dfbe5fbdd13b.png)
+
+If you have the permission to use command `/globalmarketchest list detail <shop>`, you will have a clickable text **[ Detail ]** that will execute the command to see shop details. If you don't have the permission the text will not be present. 
+![list_see_detail](https://user-images.githubusercontent.com/29657498/52166630-13672e80-2710-11e9-81e1-c2ffe16602c7.png)
+
 ***
+
 ## Command: List Detail
 
-Command: `/globalmarketchest list detail`\
+Command: `/globalmarketchest list detail <shop>`\
 Permission: `globalmarketchest.commands.detail`
 
-> This command show details of shop.
+> This command list all physical shop attached to a shop group name. In command `<shop>` is the shop group name.
+
+As for command `/globalmarketchest list`, this command provide clickable text.
+If you have the permission to use command `/globalmarketchest open <shop>`, you will have a clickable text with the shop group name (here in blue) that will execute the command to open the shop. If you don't have the permission the text will not be present.
+![list_open](https://user-images.githubusercontent.com/29657498/52166629-1104d480-2710-11e9-82ca-40d92db14d79.png)
+
+If you have the permission to use command `/globalmarketchest list tp <shop> <position>`, you will have a clickable text **[ Teleport ]** that will execute the command to teleport to physical shop. If you don't have the permission the text will not be present.
+![list_detail_tp](https://user-images.githubusercontent.com/29657498/52166628-0e09e400-2710-11e9-87ef-7e35bfc8e3ca.png)
+
 ***
+
 ## Command: List TP
 
-Command: `/globalmarketchest list tp`\
+Command: `/globalmarketchest list tp <shop> <position>`\
 Permission: `globalmarketchest.commands.detail.tp`
 
-> This command tp player to shop.
+> This command teleport the player to the physical shop selected with shop group name and position provide in parameters.
+
+**Parameters :**
+* <shop> - This parameter is the shop group name, you can obtain it with command `/globalmarketchest list`
+* <position> - This parameter is the physical shop position, you can obtain it with command `globalmarketchest list detail <shop>`. This parameter must be formatted like that : `<world_name>,<x>,<y>,<z>`
+
+_Exemple :_ `/globalmarketchest list tp Shop_hcUJy monde,219,71,-54`
+
+
+
+
