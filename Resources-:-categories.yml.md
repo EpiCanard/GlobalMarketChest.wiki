@@ -6,7 +6,7 @@ By default this categories are inspired from minecraft creative tabs, but these 
 
 All categories used for globalshop are defined in file `categories.yml`.
 
-### Category configuration
+## Category configuration
 
 Each category has a configuration template describe below that allow to customize each category as you want.
 
@@ -59,7 +59,7 @@ Tools:
     - minecraft:wooden_shovel
 ```
 
-### Category '!'
+## Category '!'
 
 The category '!' contains all items that are not inside a category.
 
