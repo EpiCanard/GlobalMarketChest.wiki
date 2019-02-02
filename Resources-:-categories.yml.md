@@ -1,4 +1,4 @@
-## Categories
+# Categories
 
 When using globalshop, in the main interface you have a list of categories to group items.
 
