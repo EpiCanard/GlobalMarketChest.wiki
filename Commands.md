@@ -1,5 +1,6 @@
 ## Auto Completion
 All commands support chat auto completion.
+It is supported for command name but also for parameters like shop group name of physical shop position.
 
 ![autocomplete](https://user-images.githubusercontent.com/29657498/52164557-95952a00-26f3-11e9-91fb-c9225fcf7df6.png)
 
@@ -13,6 +14,15 @@ Permissions: `globalmarketchest.commands`
 > This command shows the help of all commands. Its content adapts to player's permissions, it will display only commands available to the player.
 
 ![help](https://user-images.githubusercontent.com/29657498/52164628-98444f00-26f4-11e9-8da6-b421ad1af8b8.png)
+
+***
+
+## Command: Open
+
+Command: `/globalmarketchest open <shop>`\
+Permission: `globalmarketchest.commands.open`
+
+> This command opens a shop with its shop group name specified in parameters. It executes the same actions as if you had clicked on the sign.
 
 ***
 
@@ -52,14 +62,10 @@ If you have the permission to use command `/globalmarketchest list tp <shop> <po
 Command: `/globalmarketchest list tp <shop> <position>`\
 Permission: `globalmarketchest.commands.detail.tp`
 
-> This command teleport the player to the physical shop selected with shop group name and position provide in parameters.
+> This command teleports the player to the physical shop selected with shop group name and position provide in parameters.
 
 **Parameters :**
 * <shop> - This parameter is the shop group name, you can obtain it with command `/globalmarketchest list`
 * <position> - This parameter is the physical shop position, you can obtain it with command `globalmarketchest list detail <shop>`. This parameter must be formatted like that : `<world_name>,<x>,<y>,<z>`
 
 _Exemple :_ `/globalmarketchest list tp Shop_hcUJy monde,219,71,-54`
-
-
-
-
