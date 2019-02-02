@@ -1,7 +1,8 @@
-* [Language](##Language)
-* [Database connection](##Database connection)
-* [Options](##Options)
-* [Language](##Language)
+* [Language](#language)
+* [Database connection](#database-connection)
+* [Options](#options)
+* [Log](#log)
+* [Worlds allowed](#worlds-allowed)
 
 ## Language
 
