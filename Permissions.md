@@ -1,5 +1,3 @@
-# Permissions
-
 Here is describe all permissions used inside GlobalMarketChest plugin.
 
 
@@ -9,7 +7,7 @@ Here is describe all permissions used inside GlobalMarketChest plugin.
 globalmarketchest.*
 ```
 
-### Global Shop permissions
+## Global Shop permissions
 
 In this section you will find all permissions for globalshop actions (create/open shop, buy/sell auctions).
 
@@ -30,7 +28,7 @@ globalmarketchest.globalshop.createauction
 globalmarketchest.globalshop.buyauction
 ```
 
-### Permissions for commands
+## Permissions for commands
 
 In this section you will find all permissions for commands (open/list shops, tp to them).
 
@@ -54,7 +52,7 @@ globalmarketchest.commands.detail.*
 globalmarketchest.commands.detail.tp
 ```
 
-### Admin permissions
+## Admin permissions
 
 In this section you will find all permissions for admin features.
 
