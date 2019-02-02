@@ -7,7 +7,7 @@
 * [Shop link block](#shop-link-block)
 * [Price config](#price-config)
 * [Items Blacklist](#items-blacklist)
-* [Interfaces Items](#interface-items)
+* [Interfaces items](#interfaces-items)
 * [Sign](#sign)
 
 ## Language
