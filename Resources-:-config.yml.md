@@ -1,8 +1,14 @@
+**Summary:**
 * [Language](#language)
 * [Database connection](#database-connection)
 * [Options](#options)
 * [Log](#log)
 * [Worlds allowed](#worlds-allowed)
+* [Shop link block](#shop-link-block)
+* [Price config](#price-config)
+* [Items Blacklist](#items-blacklist)
+* [Interfaces Items](#interface-items)
+* [Sign](#sign)
 
 ## Language
 
