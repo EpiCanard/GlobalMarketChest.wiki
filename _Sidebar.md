@@ -1,4 +1,5 @@
 * [Home](./)
+* [Commands](./Commands)
 * [Permissions](./Permissions)
 * [Resources](./Resources)
   * [Config.yml](./Resources-:-config.yml)
