@@ -63,7 +63,7 @@ Tools:
 
 The category '!' contains all items that are not inside a category.
 
-This category can be enable/disable with configuration variable `Options.UncategorizedItems` (true => enable).
+This category can be enable/disable with configuration variable [`Options.UncategorizedItems`](./Resources-:-config.yml#options) (true => enable).
 By default the uncategorized items category is not enabled.
 
 This category can be useful if you have items without category that you still want to sell/buy.
