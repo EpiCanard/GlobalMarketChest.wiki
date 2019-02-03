@@ -21,8 +21,8 @@ On the enderchest at the bottom of the interface you will find all the informati
 ## Step 3
 After clicking on the button **Validate**, a second and last interface before the shop creation opens. 
 
-In this interface you have a list of enderchest that represent existing other shops, you can choose to assign the shop that you are creating to an other existing shop by clicking on it. They will be linked by a group name and all their auctions will be shared.
+In this interface you have a list of enderchest that represent existing other shops, you can choose to assign the shop that you are creating to an other existing shop by clicking on it. They will be linked by a group name and all their auctions will be shared.\
 ![link_with_other_shop](https://user-images.githubusercontent.com/29657498/52169704-30febd00-273d-11e9-8ae7-80c03feffc01.png)
 
-By default a group name is randomly generated for the shop, you can choose to change it by clicking on the button **Edit Group Name**. It will open your chat and you will be able to write the name that you want.
+By default a group name is randomly generated for the shop, you can choose to change it by clicking on the button **Edit Group Name**. It will open your chat and you will be able to write the name that you want.\
 ![edit_group_name](https://user-images.githubusercontent.com/29657498/52169706-36f49e00-273d-11e9-8206-2dc19a90164f.png)
