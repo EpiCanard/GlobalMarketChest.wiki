@@ -4,4 +4,5 @@
   * [Buy an auction](./HowTo-:-Buy-an-auction)
   * [Edit an auction](./HowTo-:-Edit-an-auction)
 
-You will find here a list guide to start with plugin.
+You will find here a list of guide to start with plugin.
+I advise you to start by [Create a shop](./HowTo-:-Create-a-shop) after trying others.
