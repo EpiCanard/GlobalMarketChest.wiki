@@ -1,28 +1,27 @@
-#HowTo : Create auction
-
 **Needed**\
 To create an auction the player must have the permission [`globalmarketchest.globalshop.createauction`](./Permissions#global-shop-permissions)
-And your number of active auctions must be lower than the configuration variable  `Options.MaxAuctionNumber`.
+And your number of active auctions must be lower than the configuration variable [`Options.MaxAuctionByPlayer`](./Resources-:-config.yml#options).
 
 ## Step 1
-First you need to open the shop by clicking on sign or linked block or by using the command `/globalmarketchest open <shop>
+First you need to open the shop by clicking on sign or linked block or by using the command [`/globalmarketchest open <shop>](./Commands#command-open)
 
-After opened the shop, if you have the correct permission(above), you have a nether star on the bottom right with title **Create auction**, you just have to click on it to open the next interface.
+After opening the shop, if you have the correct permission(above), you have a nether star on the bottom right with title **Create auction**, just click on it to open the next interface.
 
 ## Step 2
-In this next interface you need to drop the item that you want to sell with **SHIFT + Left Click** or by drag and drop the item in the empty space inside interface.
+In this next interface you need to drop the item that you want to sell with **SHIFT + Left Click** or drag and drop the item into the empty space of the interface.
 
 After item is set you will have two buttons on which you can (or not) clicked on it.
 
-
 **Max in one**\
 This one allow to set all items of same kind of dropped item inside your inventory in this auction. With this feature you can sell more than 64 items.\
-_Example: You dropped 31 Stone in the shop and you have 98 Stone in your inventory. When you will click on this button the 98 Stone will be put inside the auction._
+_Example: You dropped 31 Stone in the shop and you have 98 Stone in your inventory. When you will click on this button the 98 Stone will be put inside the auction._\
+> This feature can be disable with config variable [`Options.EnbableMaxInOne`](./Resources-:-config.yml#options)
 
 **Max repeat**\
 This one allow to repeat the current auction as many as possible.\
 _Example: You dropped 33 Stone and you have 98 Stone in your inventory. When you will click on this button, it will create 2 auctions of 33 items._\
 In this last example, if you have already 49 active auctions you will can create only one auction to not exceed limit of 50 auctions.
+> This feature can be disable with config variable [`Options.EnbableMaxRepeat`](./Resources-:-config.yml#options)
 
 Here again you have a nether star on the bottom right of the interface to validate your choice and go to the next interface.
 
