@@ -7,6 +7,8 @@ First you need to open the shop by clicking on sign or linked block or by using 
 
 After opening the shop, if you have the correct permission(above), you have a nether star on the bottom right with title **Create auction**, just click on it to open the next interface.
 
+***
+
 ## Step 2
 In this next interface you need to drop the item that you want to sell with **SHIFT + Left Click** or drag and drop the item into the empty space of the interface.
 
@@ -33,7 +35,10 @@ In this last example, if you have already 49 active auctions you will can create
 
 Here again you have a nether star on the bottom right of the interface to validate your choice and go to the next interface.
 
+***
+
 ## Step 3
+
 In this next interface, you can choose the price you want to set for your auction.\
 The price is defined for one item.\
 In the interface you have two lines of price range that can be configured in variable [`Price.Ranges`](./Resources-:-config.yml#price-config).
