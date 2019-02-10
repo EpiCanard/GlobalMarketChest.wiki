@@ -12,18 +12,24 @@ In this next interface you need to drop the item that you want to sell with **SH
 
 After item is set you will have two buttons on which you can (or not) clicked on it.
 
-**Max in one**
+### Max in one
 
-This one allow to set all items of same kind of dropped item inside your inventory in this auction. With this feature you can sell more than 64 items.\
-_Example: You dropped 31 Stone in the shop and you have 98 Stone in your inventory. When you will click on this button the 98 Stone will be put inside the auction._
-> This feature can be disable with config variable [`Options.EnbableMaxInOne`](./Resources-:-config.yml#options)
+This feature can be disable with config variable [`Options.EnbableMaxInOne`](./Resources-:-config.yml#options)
 
-**Max repeat**
+This button allow to set all items of same kind of dropped item inside your inventory in this auction. With this feature you can sell more than 64 items.
 
-This one allow to repeat the current auction as many as possible.\
-_Example: You dropped 33 Stone and you have 98 Stone in your inventory. When you will click on this button, it will create 2 auctions of 33 items._\
+> _Example: You dropped 31 Stone in the shop and you have 98 Stone in your inventory. When you will click on this button the 98 Stone will be put inside the auction._
+
+
+### Max repeat
+
+This feature can be disable with config variable [`Options.EnbableMaxRepeat`](./Resources-:-config.yml#options)
+
+This button allow to repeat the current auction as many as possible.
+
+>_Example: You dropped 33 Stone and you have 98 Stone in your inventory. When you will click on this button, it will create 2 auctions of 33 items._\
 In this last example, if you have already 49 active auctions you will can create only one auction to not exceed limit of 50 auctions.
-> This feature can be disable with config variable [`Options.EnbableMaxRepeat`](./Resources-:-config.yml#options)
+
 
 Here again you have a nether star on the bottom right of the interface to validate your choice and go to the next interface.
 
