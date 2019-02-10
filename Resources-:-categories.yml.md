@@ -85,8 +85,6 @@ As you can see configuration for category '!' is the same than other categories 
 
 GroupLevels is a property defined for each category that define the number of level / depth for auctions.
 
-A table will be more explicit than words ^^
-
 |                  | GroupLevels: 1 | GroupLevels: 2 | GroupLevels: 3 |
 |:----------------:|:--------------:|:--------------:|:--------------:|
 | First Interface  | Auctions of current category without group | Auctions of current category group by ItemMeta* | Auctions of current category group by item MinecraftKey* |
@@ -97,6 +95,9 @@ A table will be more explicit than words ^^
 *ItemMeta => All data that an item can store, for example enchant, item display name, etc.
 
 ### Examples
+Examples will be more explicit than words :)
+
+
 Here with GroupLevels to 3.\
 ![group_levels_2](https://user-images.githubusercontent.com/29657498/52537674-a8e66c00-2d69-11e9-924f-dcd54ddf20d1.gif)
 
