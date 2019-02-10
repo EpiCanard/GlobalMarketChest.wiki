@@ -48,3 +48,6 @@ You have also a button to reset the price to zero.
 The default price is set in configuration variable [`Options.DefaultPrice`](./Resources-:-config.yml#options).
 
 When you set you price you can click on the bottom right nether star to finally create your auction this time for good. You will be redirected to home interface and a message will notify you if the auction is well created or not.
+
+### Example
+![create_auction](https://user-images.githubusercontent.com/29657498/52538701-fcf74d80-2d75-11e9-972b-de74812f337b.gif)
