@@ -89,6 +89,9 @@ A table will be more explicit than words ^^
 
 |                  | GroupLevels: 1 | GroupLevels: 2 | GroupLevels: 3 |
 |:----------------:|:--------------:|:--------------:|:--------------:|
-| First Interface  | Auctions of current category without group | Auctions of current category group by itemMeta | Auctions of current category group by item minecraftkey* |
-| Second Interface | - | Auctions matching itemMeta of selected item | Auctions matching item minecraftkey* group by itemMeta |
-| Third Interface  | - | - | Auctions matching itemMeta of selected item |
+| First Interface  | Auctions of current category without group | Auctions of current category group by ItemMeta* | Auctions of current category group by item MinecraftKey* |
+| Second Interface | - | Auctions matching ItemMeta* of selected item | Auctions matching item MinecraftKey* group by ItemMeta* |
+| Third Interface  | - | - | Auctions matching ItemMeta* of selected item |
+
+*MinecraftKey => Item name. _Example: minecraft:stone_\
+*ItemMeta => All data that an item can store, for example enchant, item display name, etc.
