@@ -95,3 +95,13 @@ A table will be more explicit than words ^^
 
 *MinecraftKey => Item name. _Example: minecraft:stone_\
 *ItemMeta => All data that an item can store, for example enchant, item display name, etc.
+
+### Examples
+Here with GroupLevels to 3.\
+![group_levels_2](https://user-images.githubusercontent.com/29657498/52537674-a8e66c00-2d69-11e9-924f-dcd54ddf20d1.gif)
+
+Here with GroupLevels to 2.\
+![group_levels_2](https://user-images.githubusercontent.com/29657498/52537798-d384f480-2d6a-11e9-99c1-03dc7602ab52.gif)
+
+Here with GroupLevels to 1.\
+![group_levels_1](https://user-images.githubusercontent.com/29657498/52537797-d253c780-2d6a-11e9-871e-5e8769254582.gif)
