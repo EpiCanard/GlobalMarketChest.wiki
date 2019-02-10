@@ -80,3 +80,15 @@ This category can be useful if you have items without category that you still wa
 ```
 
 As you can see configuration for category '!' is the same than other categories except there isn't list `Items`. Even if you add one it will not be used.
+
+## GroupLevels
+
+GroupLevels is a property defined for each category that define the number of level / depth for auctions.
+
+A table will be more explicit than words ^^
+
+|                  | GroupLevels: 1 | GroupLevels: 2 | GroupLevels: 3 |
+|:----------------:|:--------------:|:--------------:|:--------------:|
+| First Interface  | Auctions of current category without group | Auctions of current category group by itemMeta | Auctions of current category group by item minecraftkey* |
+| Second Interface | - | Auctions matching itemMeta of selected item | Auctions matching item minecraftkey* group by itemMeta |
+| Third Interface  | - | - | Auctions matching itemMeta of selected item |
