@@ -1,7 +1,7 @@
 #HowTo : Create auction
 
 **Needed**\
-To create an auction the player must have the permission `globalmarketchest.globalshop.createauction`.
+To create an auction the player must have the permission [`globalmarketchest.globalshop.createauction`](./Permissions#global-shop-permissions)
 And your number of active auctions must be lower than the configuration variable  `Options.MaxAuctionNumber`.
 
 ## Step 1
