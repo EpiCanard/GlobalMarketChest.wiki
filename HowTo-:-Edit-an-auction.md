@@ -1,7 +1,7 @@
 There is two ways to edit one of your auction.
 
 # First way
-You can't follow the same process than [HowTo : Buy an auction](./HowTo-:-Buy-an-auction), but in **Step 4**, if the auction is yours, you will not have a button for buy the auction but 2 buttons, one for **Undo your auction** and the other to **Renew your auction**.
+You can't follow the same process than [HowTo : Buy an auction](./HowTo-:-Buy-an-auction), but in **Step 4**, if the auction is yours, you will not have a button for buy the auction but 2 buttons, one for [**Undo your auction**](./HowTo-:-Edit-an-auction#undo-auction) and the other to [**Renew your auction**](./HowTo-:-Edit-an-auction#renew-auction).
 
 # Second way
 
