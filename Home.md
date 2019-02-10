@@ -7,6 +7,11 @@ GlobalMarketChest is a spigot plugin that allow to create global shop to sell an
 ## Wiki
 On this wiki you will find all necessary information to use this plugin.
 
+You will find information to learn how to use the plugin with [HowTo](./HowTo) guides.\
+But also how you can configure it, and all you can do with it.
+From configuration of database to customization of each categories.
+
+
 ## Summary
 * [Home](./)
 * [HowTo](./HowTo)
