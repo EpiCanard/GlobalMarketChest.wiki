@@ -1,10 +1,13 @@
 There is two ways to edit one of your auction.
 
 # First way
-You can't follow the same process than [HowTo : Buy an auction](./HowTo-:-Buy-an-auction), but in **Step 4**, if the auction is yours, you will not have a button for buy the auction but 2 buttons, one for [**Undo your auction**](./HowTo-:-Edit-an-auction#undo-auction) and the other to [**Renew your auction**](./HowTo-:-Edit-an-auction#renew-auction).
+You can follow the same process than [HowTo : Buy an auction](./HowTo-:-Buy-an-auction), but in **Step 4**, if the auction is yours, you don't have a button for buy the auction but 2 buttons, one for [**Undo your auction**](./HowTo-:-Edit-an-auction#undo-auction) and the other to [**Renew your auction**](./HowTo-:-Edit-an-auction#renew-auction).
 
 # Second way
 
+The second way is by using the **Overview** interface (enchanted book in bottom-left). In this interface you can see all your auctions (In progress, Expired, Canceled, Bought, Sold). When you click on In progress or Expired auction you can [**Undo your auction**](./HowTo-:-Edit-an-auction#undo-auction) or [**Renew your auction**](./HowTo-:-Edit-an-auction#renew-auction).
+
+If you want to undo or renew a group of auction you have to buttons on top of interface.
 
 # Buttons
 
