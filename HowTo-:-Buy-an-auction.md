@@ -1,1 +1,16 @@
-# Step
+#HowTo : BuyAuction
+
+First obviously you must open a shop.
+
+## Step 1
+When you are in the shop click on a category to open it.
+
+## Step 2
+When you are in the category, select the item with meta that you want.
+If you have a GroupLevels of 3 you will have to first select the item than next the item with correct meta (exemple: If you want a mending pickaxe, you should first select the pickaxe then the mending pickaxe)
+
+## Step 3
+Select the auction that you want, you have all informations (price, seller,...) in the item lore to well choose which buy.
+
+## Step 4
+Here is the most simple part (in theory). You just have to click on middle button with title "Buy auction". And taaaddaaa you are poor !!!
