@@ -1,5 +1,3 @@
-#HowTo : BuyAuction
-
 First obviously you must open a shop.
 
 ## Step 1
