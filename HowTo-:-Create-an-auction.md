@@ -3,7 +3,7 @@ To create an auction the player must have the permission [`globalmarketchest.glo
 And your number of active auctions must be lower than the configuration variable [`Options.MaxAuctionByPlayer`](./Resources-:-config.yml#options).
 
 ## Step 1
-First you need to open the shop by clicking on sign or linked block or by using the command [`/globalmarketchest open <shop>](./Commands#command-open)
+First you need to open the shop by clicking on sign or linked block or by using the command [`/globalmarketchest open \<shop>](./Commands#command-open)
 
 After opening the shop, if you have the correct permission(above), you have a nether star on the bottom right with title **Create auction**, just click on it to open the next interface.
 
