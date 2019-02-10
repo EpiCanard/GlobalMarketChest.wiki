@@ -4,7 +4,7 @@ First obviously you must open a shop.
 When you are in the shop click on a category to open it.
 
 ## Step 2
-When you are in the category, select the item with meta that you want.
+When you are in the category, select the item with meta that you want.\
 If you have a GroupLevels of 3 you will have to first select the item than next the item with correct meta (exemple: If you want a mending pickaxe, you should first select the pickaxe then the mending pickaxe)
 
 See [GroupLevels](./Resources-:-categories.yml#grouplevels).
