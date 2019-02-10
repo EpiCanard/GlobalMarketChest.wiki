@@ -20,5 +20,9 @@ Select the auction that you want, you have all information (price, seller,...) i
 
 ## Step 4
 Here is the most simple part (in theory). You just have to click on middle button (not of your mouse) with title "Buy auction". And taaaddaaa you are poor !!!
+
 The item is added to your inventory and your are redirected to previous interface.
 If you don't have enough place in your inventory to add the auction item, a warning will display in interface. Same if you don't have enough money or if someone bought the auction in the meantime.
+
+### Example
+![buy_auction](https://user-images.githubusercontent.com/29657498/52537867-c1578600-2d6b-11e9-8657-7f4efb43ac27.gif)
