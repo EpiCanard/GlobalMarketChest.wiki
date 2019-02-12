@@ -18,7 +18,7 @@ While there is no other storage system you will also need **MySQL**.
  - Paginator to see auctions 27 by 27
  - Smart sorting system to see first cheapest auctions and than oldest
  - Easy price selector
- - Advanced categ
+ - Advanced categories system
  - High configurability
    - All items composing interfaces can be changed (item used, title and lore)
    - Language can easily configured
@@ -58,7 +58,7 @@ Discord: [https://discord.gg/UuGAcCa](https://discord.gg/UuGAcCa)
 
 - Freebuild.fr - play.freebuild.fr [website](https://freebuild.fr)
 
-If you are using GlobalMarketChest on your server and  your server is public you can add a comment with your server name and I.
+If you are using GlobalMarketChest on your server and  your server is public you can leave a note and add a comment with your server name and ip.
 
 ![thanks](https://user-images.githubusercontent.com/29657498/52669107-95780400-2f15-11e9-85e6-5d03be20c561.png)
 
