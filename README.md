@@ -2,13 +2,13 @@
 
 GlobalMarketChest is a spigot plugin that allow to create easily global shops to sell and buy auctions. You interact with the plugin through Chest interfaces.
 
-![dependencies](https://user-images.githubusercontent.com/29657498/52668342-9c9e1280-2f13-11e9-8a4c-546045cfb211.png)
+![dependencies](https://user-images.githubusercontent.com/29657498/52669077-885b1500-2f15-11e9-9bf6-bd9a8e5f6692.png)
 
 To work you will need the plugin **Vault** to handle the economy.
 
 While there is no other storage system you will also need **MySQL**.
 
-![features](https://user-images.githubusercontent.com/29657498/52668374-aaec2e80-2f13-11e9-8a2f-95cb83e9fd62.png)
+![features](https://user-images.githubusercontent.com/29657498/52669088-8d1fc900-2f15-11e9-9a95-feed5e0f9491.png)
 
  - User friendly shop interfaces
  - A unique place to sell/buy items and improve interaction between players
@@ -29,7 +29,7 @@ While there is no other storage system you will also need **MySQL**.
 - Highly configurable interfaces through config file
 - Interface loader that auto adapt to available interfaces
 
-![installation](https://user-images.githubusercontent.com/29657498/52668382-b0497900-2f13-11e9-81a3-cb029b465dbd.png)
+![installation](https://user-images.githubusercontent.com/29657498/52669091-8ee98c80-2f15-11e9-8345-5a32790502f3.png)
 
 1. Download the file **GlobalMarketChest.jar**
 2. Add the file in the folder **plugins** of your server.
@@ -38,29 +38,29 @@ While there is no other storage system you will also need **MySQL**.
 5. Reload the plugin or server
 6. If your database informations are correct, the plugin should now work :) If it's not the case don't hesitate to come on Discord ([https://discord.gg/UuGAcCa](https://discord.gg/UuGAcCa)) to ask for help.
 
-![documentation](https://user-images.githubusercontent.com/29657498/52668365-a4f64d80-2f13-11e9-876a-8408e4e0e90f.png)
+![documentation](https://user-images.githubusercontent.com/29657498/52669084-8b560580-2f15-11e9-9bac-7f35eda9ff0f.png)
 
 You can find all information that you need to use and configure this plugin in the [wiki](https://github.com/EpiCanard/GlobalMarketChest/wiki).
 
-![support](https://user-images.githubusercontent.com/29657498/52668390-b5a6c380-2f13-11e9-8ef4-e81b08b58198.png)
+![support](https://user-images.githubusercontent.com/29657498/52669100-9315aa00-2f15-11e9-8fe8-6587444de6ce.png)
 
 If you find a bug or want to make a suggestion to improve the plugin please open an [issue](https://github.com/EpiCanard/GlobalMarketChest/issues) on GitHub.
 
 If you want to participate to development of this plugin, fork the GitHub, make your modifications and open a Pull Request.
 
-![links](https://user-images.githubusercontent.com/29657498/52668384-b3446980-2f13-11e9-806b-e97a234ff5ee.png)
+![links](https://user-images.githubusercontent.com/29657498/52669097-914be680-2f15-11e9-8c9f-e1da6600ed81.png)
 
 GitHub: [https://github.com/EpiCanard/GlobalMarketChest](https://github.com/EpiCanard/GlobalMarketChest)
 
 Discord: [https://discord.gg/UuGAcCa](https://discord.gg/UuGAcCa)
 
-![using](https://user-images.githubusercontent.com/29657498/52668400-b93a4a80-2f13-11e9-90d3-d529168c44fe.png)
+![using](https://user-images.githubusercontent.com/29657498/52669114-9741c780-2f15-11e9-9838-5209bae11786.png)
 
 - Freebuild.fr - play.freebuild.fr [website](https://freebuild.fr)
 
 If you are using GlobalMarketChest on your server and  your server is public you can add a comment with your server name and I.
 
-![thanks](https://user-images.githubusercontent.com/29657498/52668393-b7708700-2f13-11e9-9056-d71e1b02dad1.png)
+![thanks](https://user-images.githubusercontent.com/29657498/52669107-95780400-2f15-11e9-85e6-5d03be20c561.png)
 
 I would like to thanks the server Freebuild.fr that helps me during development of this plugin.
 
