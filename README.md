@@ -18,7 +18,7 @@ While there is no other storage system you will also need **MySQL**.
  - Paginator to see auctions 27 by 27
  - Smart sorting system to see first cheapest auctions and than oldest
  - Easy price selector
- - Advanced categories system
+ - Advanced categories system by default inspired by creative tabs but can be totally customized
  - High configurability
    - All items composing interfaces can be changed (item used, title and lore)
    - Language can easily configured
