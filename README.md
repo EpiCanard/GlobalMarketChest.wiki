@@ -1,6 +1,6 @@
 ![banner](https://user-images.githubusercontent.com/29657498/52167675-07369d80-271f-11e9-86ff-362db527f854.png)
 
-GlobalMarketChest is a spigot plugin that allow to create easily global shops to sell and buy auctions. You interact with the plugin through Chest interfaces.
+GlobalMarketChest is a spigot plugin that allow to create easily global shops to sell and buy auctions. You interact with shops through Chest graphical interfaces.
 
 ![dependencies](https://user-images.githubusercontent.com/29657498/52743417-45af4080-2fda-11e9-8be7-4b645e77e898.png)
 
@@ -10,24 +10,37 @@ While there is no other storage system you will also need **MySQL**.
 
 ![features](https://user-images.githubusercontent.com/29657498/52743424-4ba52180-2fda-11e9-8fe1-dded69d0dd85.png)
 
- - User friendly shop interfaces
+ - User friendly shop graphical interfaces
+ - Fluid graphical interfaces
+ - Simple and instinctive shop creation process
  - A unique place to sell/buy items and improve interaction between players
- - Easy process to create / buy auction
- - Advanced feature to repeat your auction as many as possible
- - Advanced feature to put all similar items of your inventory  in your auction (you can go higher than 64 items)
- - Paginator to see auctions 27 by 27
  - Smart sorting system to see first cheapest auctions and than oldest
+ - Paginator to see auctions 27 by 27
+ - Easy process to create / buy auction
  - Easy price selector
+ - Advanced feature to repeat the auction that you are creating as many as possible
+ - Advanced feature to put all similar items of your inventory  in the auction that you are creating (you can go higher than 64 items)
  - Advanced categories system by default inspired by creative tabs but can be totally customized
+ - Detailed permissions system
+ - Complete commands to list, teleport to and open shops (with autocompletion)
  - High configurability
    - All items composing interfaces can be changed (item used, title and lore)
-   - Language can easily configured
+   - Language can easily be configured
    - Categories totally configurable (display item, title, position, items contains, GroupLevels)
+    - Many features can be configured/disabled
 
 **Technical features :**
 
 - Highly configurable interfaces through config file
 - Interface loader that auto adapt to available interfaces
+
+**In coming features**
+
+- Multi database support (yml, postgresql, SQLite, mongodb)
+- AuctionShop (maybe another name) - Here roles are reversed, the player ask for an item and a quantity he need and players come to sell to him the wanted item
+- AdminShop - Here players can find all item they want infinitely.
+- LocalShop - With this shop only the owner can sell auctions in it.
+- Maybe the split of this plugin in multiple little plugins (core, globalshop,adminshop,...)  to improve scalability of this plugin
 
 ![installation](https://user-images.githubusercontent.com/29657498/52743428-4ea01200-2fda-11e9-94eb-3f9bba72e926.png)
 
