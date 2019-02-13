@@ -42,23 +42,22 @@ While there is no other storage system you will also need **MySQL**.
 
 You can find all information that you need to use and configure this plugin in the [wiki](https://github.com/EpiCanard/GlobalMarketChest/wiki).
 
-![support](https://user-images.githubusercontent.com/29657498/52669100-9315aa00-2f15-11e9-8fe8-6587444de6ce.png)
+![support](https://user-images.githubusercontent.com/29657498/52744544-439ab100-2fdd-11e9-8ec8-b18edd602689.png)
 
 If you find a bug or want to make a suggestion to improve the plugin please open an [issue](https://github.com/EpiCanard/GlobalMarketChest/issues) on GitHub.
 
 If you want to participate to development of this plugin, fork the GitHub, make your modifications and open a Pull Request.
 
-![links](https://user-images.githubusercontent.com/29657498/52669097-914be680-2f15-11e9-8c9f-e1da6600ed81.png)
-
-GitHub: [https://github.com/EpiCanard/GlobalMarketChest](https://github.com/EpiCanard/GlobalMarketChest)
-
+If you have questions, you can contact me on discord.
 Discord: [https://discord.gg/UuGAcCa](https://discord.gg/UuGAcCa)
 
-![using](https://user-images.githubusercontent.com/29657498/52669114-9741c780-2f15-11e9-9838-5209bae11786.png)
+Source GitHub: [https://github.com/EpiCanard/GlobalMarketChest](https://github.com/EpiCanard/GlobalMarketChest)
+
+![using](https://user-images.githubusercontent.com/29657498/52744655-970cff00-2fdd-11e9-9dbe-697f46eafd12.png)
 
 - Freebuild.fr - play.freebuild.fr [website](https://freebuild.fr)
 
-If you are using GlobalMarketChest on your server and  your server is public you can leave a note and add a comment with your server name and ip.
+If you are using GlobalMarketChest on your server and  your server is public you can leave a review with your server name and ip.
 
 ![thanks](https://user-images.githubusercontent.com/29657498/52743433-5069d580-2fda-11e9-8d34-ae14557c1311.png)
 
