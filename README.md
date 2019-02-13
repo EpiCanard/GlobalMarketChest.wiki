@@ -85,3 +85,10 @@ If you are using GlobalMarketChest on your server and  your server is public you
 I would like to thanks the server Freebuild.fr that helps me during development of this plugin.
 
 I would like to thanks the player Icodak that make the logo of this plugin.
+
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+  <input type="hidden" name="cmd" value="_s-xclick" />
+  <input type="hidden" name="hosted_button_id" value="ALYLAVBZCPC7C" />
+  <input type="image" src="https://www.paypalobjects.com/en_US/FR/i/btn/btn_donateCC_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" />
+  <img alt="" border="0" src="https://www.paypal.com/en_FR/i/scr/pixel.gif" width="1" height="1" />
+</form>
