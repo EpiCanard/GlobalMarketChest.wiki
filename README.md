@@ -1,6 +1,6 @@
 ![banner](https://user-images.githubusercontent.com/29657498/52167675-07369d80-271f-11e9-86ff-362db527f854.png)
 
-GlobalMarketChest is a spigot plugin that allow to create easily global shops to sell and buy auctions. You interact with shops through Chest graphical interfaces.
+GlobalMarketChest is a spigot plugin that allows to create easily global shops to sell and buy auctions. You interact with shops through Chest graphical interfaces.
 
 ![dependencies](https://user-images.githubusercontent.com/29657498/52743417-45af4080-2fda-11e9-8be7-4b645e77e898.png)
 
