@@ -17,6 +17,15 @@ Permissions: `globalmarketchest.commands`
 
 ***
 
+## Command: Version
+
+Command: `/globalmarketchest version`\
+Permissions: `globalmarketchest.commands`
+
+> This command shows the plugin version.
+
+***
+
 ## Command: Open
 
 Command: `/globalmarketchest open <shop>`\
