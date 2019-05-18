@@ -9,18 +9,19 @@
 * [Items Blacklist](#items-blacklist)
 * [Interfaces items](#interfaces-items)
 * [Sign](#sign)
+* [Chat](#chat)
 
 ## Language
 
 The plugin has language files, they are stored inside jar and extracted when you define the variable *Lang* inside config.yml.
 
 ```YAML
-# Possible values : _lang-fr_FR.yml_ and _lang-en_EN.yml_
+# Possible values : lang-fr_FR.yml, lang-en_US.yml, lang-zh_CN.yml
 General:
   Lang: "lang-fr_FR.yml"
 ```
 
-_NB : For now the plugin support only french and english but if you want add language don't hesitate to open a pull request with your new language file. You can find available language files [here](https://github.com/EpiCanard/GlobalMarketChest/tree/master/src/main/resources)_
+_NB : For now the plugin support only french, english and partially chinese but if you want add language don't hesitate to open a pull request with your new language file. You can find available language files [here](https://github.com/EpiCanard/GlobalMarketChest/tree/master/src/main/resources/langs)_
 
 ***
 
@@ -162,6 +163,8 @@ ItemsBlacklist:
   - minecraft:repeating_command_block
   - minecraft:structure_block
   - minecraft:structure_void
+  - minecraft:jigsaw
+  - minecraft:suspicious_stew
 ```
 
 ***
@@ -214,6 +217,9 @@ Interfaces:
     FreePrice: minecraft:lime_stained_glass_pane
     CircleSetItem: "minecraft:lime_stained_glass_pane"
     CircleUnsetItem: "minecraft:blue_stained_glass_pane"
+    YesButton: "minecraft:lime_wool"
+    NoButton: "minecraft:red_wool"
+    Question: "minecraft:redstone_torch"
 ```
 
 ***
@@ -235,3 +241,24 @@ Sign:
       FirstLineToCreate: "globalshop"
     # The text displayed on the sign when shop creation failed
     NotWorkingShopDisplayName : "&c[DisableShop]"
+```
+
+***
+
+## Chat
+
+In some cases, you may have to interact with the chat (eg: search of auction by name). All configuration is available here.
+
+``` YAML
+Chat:
+  # Define if a timeout must be used when the player is in chat mode (ex: when search auction by name)
+  UseTimeout: true
+  # Timeout in seconds used when the player is in chat mode (ex: when search auction by name)
+  Timeout: 10
+  # Define if the player can use a specific sequence to exit the chat mode
+  UseExitSequence: true
+  # Sequence to write to exit the chat mode
+  ExitSequence: "exit"
+  # Define if the display message (Divers.ExitChatMode) must be displayed
+  DisplayHelpExit: true
+```
