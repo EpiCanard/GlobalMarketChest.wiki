@@ -1,3 +1,5 @@
+**NB:** if `PlayerOnly` is set to false the console can execute this command else only player can execute it.
+
 ## Auto Completion
 All commands support chat auto completion.
 It is supported for command name but also for parameters like shop group name of physical shop position.
@@ -9,7 +11,8 @@ It is supported for command name but also for parameters like shop group name of
 ## Command: Help
 
 Command: `/globalmarketchest help`\
-Permissions: `globalmarketchest.commands`
+Permissions: `globalmarketchest.commands`\
+PlayerOnly: false
 
 > This command shows the help of all commands. Its content adapts to player's permissions, it will display only commands available to the player.
 
@@ -20,7 +23,8 @@ Permissions: `globalmarketchest.commands`
 ## Command: Version
 
 Command: `/globalmarketchest version`\
-Permissions: `globalmarketchest.commands`
+Permissions: `globalmarketchest.commands`\
+PlayerOnly: false
 
 > This command shows the plugin version.
 
@@ -29,16 +33,38 @@ Permissions: `globalmarketchest.commands`
 ## Command: Open
 
 Command: `/globalmarketchest open <shop>`\
-Permission: `globalmarketchest.commands.open`
+Permission: `globalmarketchest.commands.open`\
+PlayerOnly: true
 
 > This command opens a shop with its shop group name specified in parameters. It executes the same actions as if you had clicked on the sign.
+
+***
+
+## Command: Open (For admin)
+
+Command: `/globalmarketchest open <shop> [player]`\
+Permission: `globalmarketchest.admin.commands.open`\
+PlayerOnly: false
+
+> This command opens a shop with its shop group name specified in parameters and the name of the player on which the shop must be opened. It executes the same actions as if the selected player had clicked on the sign.
+
+***
+
+## Command: Close (For admin)
+
+Command: `/globalmarketchest close <player>`\
+Permission: `globalmarketchest.admin.commands.close`\
+PlayerOnly: false
+
+> If the selected player in parameter has a shop opened, this command will close the GUI.
 
 ***
 
 ## Command: List
 
 Command: `/globalmarketchest list`\
-Permission: `globalmarketchest.commands.list`
+Permission: `globalmarketchest.commands.list`\
+PlayerOnly: false
 
 > This command list all globalshop that exist. It will list only shop group name. If you want to list physical shops attached to a shop group name use commande `/globalmarketchest list detail <shop>`
 
@@ -53,7 +79,8 @@ If you have the permission to use command `/globalmarketchest list detail <shop>
 ## Command: List Detail
 
 Command: `/globalmarketchest list detail <shop>`\
-Permission: `globalmarketchest.commands.detail`
+Permission: `globalmarketchest.commands.list.detail`\
+PlayerOnly: false
 
 > This command list all physical shop attached to a shop group name. In command `<shop>` is the shop group name.
 
@@ -69,7 +96,8 @@ If you have the permission to use command `/globalmarketchest list tp <shop> <po
 ## Command: List TP
 
 Command: `/globalmarketchest list tp <shop> <position>`\
-Permission: `globalmarketchest.commands.detail.tp`
+Permission: `globalmarketchest.commands.list.tp`\
+PlayerOnly: true
 
 > This command teleports the player to the physical shop selected with shop group name and position provide in parameters.
 
