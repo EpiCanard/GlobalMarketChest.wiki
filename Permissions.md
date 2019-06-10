@@ -45,11 +45,12 @@ globalmarketchest.commands.open
 # Can list all shops with command
 globalmarketchest.commands.list.*
 
-# Can see all shop position for a group of shop
-globalmarketchest.commands.detail.*
-
 # Can be teleport to a specific shop
-globalmarketchest.commands.detail.tp
+globalmarketchest.commands.list.tp
+
+# Can see all shop position for a group of shop
+globalmarketchest.commands.list.detail
+
 ```
 
 ## Admin permissions
@@ -62,4 +63,13 @@ globalmarketchest.admin.*
 
 #Can delete any shop
 globalmarketchest.admin.deleteshop
+
+# Can use all admin commands
+globalmarketchest.admin.commands.*
+
+# Can open a shop for another player
+globalmarketchest.admin.commands.open
+
+# Can close the inyerface of another player
+globalmarketchest.admin.commands.close
 ```
