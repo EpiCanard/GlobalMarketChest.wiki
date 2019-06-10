@@ -10,13 +10,14 @@
 * [Interfaces items](#interfaces-items)
 * [Sign](#sign)
 * [Chat](#chat)
+* [Ranks](#ranks)
 
 ## Language
 
 The plugin has language files, they are stored inside jar and extracted when you define the variable *Lang* inside config.yml.
 
 ```YAML
-# Possible values : lang-fr_FR.yml, lang-en_US.yml, lang-zh_CN.yml
+# Possible values : lang-fr_FR.yml, lang-en_US.yml, lang-zh_CN.yml, lang-de_DE.yml
 General:
   Lang: "lang-fr_FR.yml"
 ```
@@ -66,31 +67,44 @@ Options:
   EnableMaxInOne: true
   # Define if the button MaxRepeat in CreateAuction view must be here
   EnableMaxRepeat: true
+  # Define if a player can find similar auctions with drag and drop on category view 
+  EnableSimilarAuctions: true
   # Default price for new auctions
   DefaultPrice: 100
   # Use the price of the last similar auction as price of new auction
   UseLastPrice: true
   # Define the maximum auctions by player
-  MaxAuctionByPlayer : 50
+  MaxAuctionByPlayer: 50
+  # Define you want to limit the max globalshop a player can create
+  LimitGlobalShopByPlayer: false
+  # Define the max globalshop a player can create. To works, player must have permission: globalmarketchest.globalshop.createshop
+  MaxGlobalShopByPlayer: 1
   # Broadcast a message inside the current world when a player buy an auction
   BroadcastInsideWorld: true
   # Notify the player everywhere on the server when a player buy one of his auctions
   NotifyPlayer: true
   # An auction expire if it is older than NumberDaysExpiration
   NumberDaysExpiration: 7
+  # -1 to ignore purge else specific a number of days to purge database every n days
+  # NOT YET SUPPORTED
+  PurgeInterval: 30
   # Define if the player can create auctions with an item damaged
   AcceptDamagedItems: false
+  # Radius around the sign an 'AllowedLinkBlock' can be linked
+  RadiusLinkBlock: 1
 ```
 
 ***
 
 ## Log
-You can disable the prefix of message sent by the plugin with config below.
+You can disable or change the prefix of message sent by the plugin with config below.
 
 ```YAML
 Logs:
   # If set to true the prefix [GlobalMarketChest] inside messages will be removed
   HidePrefix: false
+  # Define the prefix displayed inside messages
+  Prefix: "&a[GlobalMarketChest]"
 ```
 ***
 ## Worlds allowed
@@ -264,7 +278,7 @@ Chat:
   # Define if the display message (Divers.ExitChatMode) must be displayed
   DisplayHelpExit: true
 ```
-
+***
 ## Ranks
 
 Ranks allow to override some parameters available inside Options section. For now you can only override 3 parameters: - MaxAuctionByPlayer
