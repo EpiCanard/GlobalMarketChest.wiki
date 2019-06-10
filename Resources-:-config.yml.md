@@ -42,6 +42,8 @@ Connection:
   User: my_user
   # The password of the user set above
   Password: my_password
+  # Define if the connection must be secure or not with ssl
+  UseSSL: false
   # The prefix you want to user of tables to avoid conflicts with other tables
   TablePrefix: GMC_
   # The simultaneous connection always active to reduce time of interface execution
@@ -261,4 +263,33 @@ Chat:
   ExitSequence: "exit"
   # Define if the display message (Divers.ExitChatMode) must be displayed
   DisplayHelpExit: true
+```
+
+## Ranks
+
+Ranks allow to override some parameters available inside Options section. For now you can only override 3 parameters: - MaxAuctionByPlayer
+- LimitGlobalShopByPlayer
+- MaxGlobalShopByPlayer
+
+To give access to a rank to a player you must set him the permissions, globalmarketchest.ranks.<rank_name>. For example for member you have to give the access to permission globalmarketchest.ranks.member
+
+Ranks can be combined together, it will keep the higher value for numbers and it will keep the false value for boolean.
+Each rank inherits the parameters inside Options section.
+
+NB : Don't forget to set parameter Ranking.EnableRanks to true to test ranks
+
+``` YAML
+Ranking:
+  # Define if the ranks system is enabled
+  EnableRanks: false
+  # List of ranks
+  Ranks:
+    # Name of rank
+    # A rank can be given to a player by giving the permission globalmarketchest.ranks.<rank_name>
+    # Example here: globalmarketchest.ranks.member
+    Member:
+      # Property that override default property for player with this rank
+      MaxAuctionByPlayer: 100
+      # Property that override default property for player with this rank
+      MaxGlobalShopByPlayer: 1
 ```
