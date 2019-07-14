@@ -70,6 +70,9 @@ globalmarketchest.admin.commands.*
 # Can open a shop for another player
 globalmarketchest.admin.commands.open
 
-# Can close the inyerface of another player
+# Can close the interface of another player
 globalmarketchest.admin.commands.close
+
+# Can use fix command
+globalmarketchest.admin.commands.fix
 ```
