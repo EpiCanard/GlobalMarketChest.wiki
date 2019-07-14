@@ -106,3 +106,19 @@ PlayerOnly: true
 * <position> - This parameter is the physical shop position, you can obtain it with command `globalmarketchest list detail <shop>`. This parameter must be formatted like that : `<world_name>,<x>,<y>,<z>`
 
 _Exemple :_ `/globalmarketchest list tp Shop_hcUJy monde,219,71,-54`
+
+***
+
+## Command: Fix Auctions (For admin)
+
+Command: `/globalmarketchest fix auctions [active | all]`\
+Permission: `globalmarketchest.admin.commands.fix`\
+PlayerOnly: false
+
+> When you change version of minecraft (ex: from 1.13 to 1.14) itemMeta of items can change and cause to display same items inside two groups on interface.\
+> This command fix this issue by converting all auctions to current minecraft version
+
+
+**Parameter :**
+* active : Only auction in progress or expired are update
+* all : All auctions are update even auctions inside history
