@@ -17,7 +17,7 @@
 The plugin has language files, they are stored inside jar and extracted when you define the variable *Lang* inside config.yml.
 
 ```YAML
-# Possible values : lang-fr_FR.yml, lang-en_US.yml, lang-zh_CN.yml, lang-de_DE.yml
+# Possible values : lang-fr_FR.yml, lang-en_US.yml, lang-zh_CN.yml, lang-de_DE.yml, lang-pl_PL.yml, lang-tr_TR.yml
 General:
   Lang: "lang-fr_FR.yml"
 ```
