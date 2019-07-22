@@ -3,7 +3,7 @@
 * [Database connection](#database-connection)
 * [Options](#options)
 * [Log](#log)
-* [Worlds allowed](#worlds-allowed)
+* [Shop Worlds](#shop-worlds)
 * [Shop link block](#shop-link-block)
 * [Price config](#price-config)
 * [Items Blacklist](#items-blacklist)
@@ -107,15 +107,31 @@ Logs:
   Prefix: "&a[GlobalMarketChest]"
 ```
 ***
-## Worlds allowed
+## Shop Worlds
 
-You can define in which world GlobalShop can be created. If the world in which you are trying to create the GlobalShop is not allowed the shop creation will not be possible.
+You can define in which world GlobalShop can or can't be created.
+
+ShopWorlds have two mode:
+
+**Type: blacklist**
+* If the world in which you are trying to create the GlobalShop is inside `ShopWorlds.Worlds` shop creation will not be possible in this world.
+* If your world is not inside the list you can create the shop.
+
+**Type: whitelist**
+Whitelist is the total opposite of blacklist.
+* If the world in which you are trying to create the GlobalShop is inside `ShopWorlds.Worlds` shop creation will be possible in this world.
+* If your world is not inside the list you shop creation will not be possible.
 
 ```YAML
-WorldAllowed:
-  - world
-  - world_the_end
-  - world_nether
+# Define on which worlds you can or can't create a shop
+ShopWorlds:
+  # Define which type of filter is used
+  # Possible value : whitelist or blacklist (default blacklist if not specified)
+  Type: 'blacklist'
+  # List of world allowed (whitelist) or forbidden (blacklist)
+  Worlds:
+  # - world
+  # - world_the_end
 ```
 
 ***
