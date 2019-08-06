@@ -1,6 +1,6 @@
 **Summary :**
 * [Language](#language)
-* [Database connection](#database-connection)
+* [Storage](#storage)
 * [Options](#options)
 * [Log](#log)
 * [Shop Worlds](#shop-worlds)
@@ -26,29 +26,36 @@ _NB : For now the plugin support only french, english and partially chinese but 
 
 ***
 
-## Database connection
+## Storage
 
-Everything needed to connect to database is available in config variable *Connection*.
-For the moment the plugin only support MySQL database, but others will come soon.
+Everything needed to connect to database is available in config variable *Storage*.
+There is two type of storage :
+- SQLite (default) : It's local database you don't need to configure anything it works alone.
+- MySQL : It's a remove database, if you want to use it you will need to handle yourself the MySQL server.
 
 ```YAML
-Connection:
-  # The url/ip to you access your database server
-  Host: localhost
-  # Port used by your database server
-  Port: 3306
-  # The database name that you have already created
-  Database: my_database
-  # The user you want to use to login
-  User: my_user
-  # The password of the user set above
-  Password: my_password
-  # Define if the connection must be secure or not with ssl
-  UseSSL: false
+Storage:
+  # Storage type. Possible values: sqlite, mysql
+  # If Storage type is equals to mysql you will need to fill informations inside Connection part
+  Type: sqlite
   # The prefix you want to user of tables to avoid conflicts with other tables
   TablePrefix: GMC_
-  # The simultaneous connection always active to reduce time of interface execution
-  SimultaneousConnection: 4
+  # Connection informations
+  Connection:
+    # The url/ip to access to your database server
+    Host: localhost
+    # Port used by your database server
+    Port: 3306
+    # The database name that you have already created
+    Database: my_database
+    # The user you want to use to login
+    User: my_user
+    # The password of the user set above
+    Password: my_password
+    # Define if the connection must be secure or not with ssl
+    # UseSSL: false
+    # The simultaneous connection always active to reduce time of interface execution
+    SimultaneousConnection: 4
 ```
 
 When the server start if they don't exist, the plugin will create 2 tables : *\<prefix>_Auctions* and *\<prefix>_Shops*.
