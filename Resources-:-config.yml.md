@@ -31,7 +31,7 @@ _NB : For now the plugin support only french, english and partially chinese but 
 Everything needed to connect to database is available in config variable *Storage*.
 There is two type of storage :
 - SQLite (default) : It's local database you don't need to configure anything it works alone.
-- MySQL : It's a remove database, if you want to use it you will need to handle yourself the MySQL server.
+- MySQL : It's a remote database, if you want to use it you will need to handle yourself the MySQL server.
 
 ```YAML
 Storage:
