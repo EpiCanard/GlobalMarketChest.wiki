@@ -61,8 +61,17 @@ In this section you will find all permissions for admin features.
 # Can use all admin features
 globalmarketchest.admin.*
 
-#Can delete any shop
-globalmarketchest.admin.deleteshop
+# Can use admin features for shops
+globalmarketchest.admin.shops.*
+
+# Can delete any shop
+globalmarketchest.admin.shops.deleteshop
+
+# Can remove player auction
+globalmarketchest.admin.shops.removeauction
+
+# Can see auctions of a player
+globalmarketchest.admin.shops.seeauctions
 
 # Can use all admin commands
 globalmarketchest.admin.commands.*
