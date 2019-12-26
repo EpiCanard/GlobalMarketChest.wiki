@@ -1,5 +1,22 @@
 The plugin contains some resources files listed below :
-* [config.yml](./Resources-:-config.yml) ([file](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/config.yml))
-* [categories.yml](./Resources-:-categories.yml) ([file](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/categories.yml))
-* lang-fr_FR.yml ([file](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/lang-fr_FR.yml))
-* lang-en_EN.yml ([file](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/lang-en_EN.yml))
+### Languages :
+* English - [lang-en_US.yml ](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/langs/lang-en_US.yml)
+* French - [lang-fr_FR.yml ](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/langs/lang-fr_FR.yml)
+* Chinese - [lang-zh_CN.yml ](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/langs/lang-zh_CN.yml)
+* Deutsch - [lang-de_DE.yml ](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/langs/lang-de_DE.yml)
+* Polish - [lang-pl_PL.yml ](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/langs/lang-pl_PL.yml)
+* Turkish - [lang-tr_TR.yml ](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/langs/lang-tr_TR.yml)
+* Russian - [lang-ru_RU.yml ](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/langs/lang-ru_RU.yml)
+
+### Configs :
+For 1.12:
+* [config.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.12/config.yml)
+* [categories.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.12/categories.yml)
+
+For 1.13:
+* [config.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.13/config.yml)
+* [categories.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.13/categories.yml)
+
+For 1.14:
+* [config.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.14/config.yml)
+* [categories.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.14/categories.yml)
