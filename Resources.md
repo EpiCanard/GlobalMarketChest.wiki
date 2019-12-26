@@ -9,6 +9,9 @@ The plugin contains some resources files listed below :
 * Russian - [lang-ru_RU.yml ](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/langs/lang-ru_RU.yml)
 
 ### Configs :
+[Wiki - Config](./Resources-:-config.yml)
+[Wiki - Categories](./Resources-:-categories.yml)
+
 For 1.12:
 * [config.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.12/config.yml)
 * [categories.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.12/categories.yml)
