@@ -328,9 +328,11 @@ Chat:
 ***
 ## Ranks
 
-Ranks allow to override some parameters available inside Options section. For now you can only override 3 parameters: - MaxAuctionByPlayer
+Ranks allow to override some parameters available inside Options section. For now you can only override 4 parameters:
+- MaxAuctionByPlayer
 - LimitGlobalShopByPlayer
 - MaxGlobalShopByPlayer
+- NumberDaysExpiration
 
 To give access to a rank to a player you must set him the permissions, globalmarketchest.ranks.<rank_name>. For example for member you have to give the access to permission globalmarketchest.ranks.member
 
