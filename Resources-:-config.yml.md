@@ -17,12 +17,12 @@
 The plugin has language files, they are stored inside jar and extracted when you define the variable *Lang* inside config.yml.
 
 ```YAML
-# Possible values : lang-fr_FR.yml, lang-en_US.yml, lang-zh_CN.yml, lang-de_DE.yml, lang-pl_PL.yml, lang-tr_TR.yml
+# Possible values : lang-fr_FR.yml, lang-en_US.yml, lang-zh_CN.yml, lang-de_DE.yml, lang-pl_PL.yml, lang-tr_TR.yml, lang-ru_RU.yml
 General:
   Lang: "lang-fr_FR.yml"
 ```
 
-_NB : For now the plugin support french, english, chinese, german, polish and turkish. If you want add language don't hesitate to open a pull request with your new language file. You can find available language files [here](https://github.com/EpiCanard/GlobalMarketChest/tree/master/src/main/resources/langs)_
+_NB : For now the plugin support french, english, chinese, german, polish, turkish and russian. If you want add language don't hesitate to open a pull request with your new language file. You can find available language files [here](https://github.com/EpiCanard/GlobalMarketChest/tree/master/src/main/resources/langs)_
 
 ***
 
