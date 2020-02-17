@@ -22,7 +22,7 @@ General:
   Lang: "lang-fr_FR.yml"
 ```
 
-_NB : For now the plugin support only french, english and partially chinese but if you want add language don't hesitate to open a pull request with your new language file. You can find available language files [here](https://github.com/EpiCanard/GlobalMarketChest/tree/master/src/main/resources/langs)_
+_NB : For now the plugin support french, english, chinese, german, polish and turkish. If you want add language don't hesitate to open a pull request with your new language file. You can find available language files [here](https://github.com/EpiCanard/GlobalMarketChest/tree/master/src/main/resources/langs)_
 
 ***
 
@@ -74,7 +74,9 @@ Options:
   EnableMaxInOne: true
   # Define if the button MaxRepeat in CreateAuction view must be here
   EnableMaxRepeat: true
-  # Define if a player can find similar auctions with drag and drop on category view 
+  # Define if the buttons to repeat the auction one by one in CreateAuction view must be here (RepeatIncresae and RepeatDecrease)
+  EnableRepeatOneByOne: true
+  # Define if a player can find similar auctions with drag and drop on category view
   EnableSimilarAuctions: true
   # Default price for new auctions
   DefaultPrice: 100
@@ -88,6 +90,8 @@ Options:
   MaxGlobalShopByPlayer: 1
   # Broadcast a message inside the current world when a player buy an auction
   BroadcastInsideWorld: true
+  # Send a message (number of sold auctions) to player when join a server
+  MessageLoginSoldAuctions: true
   # Notify the player everywhere on the server when a player buy one of his auctions
   NotifyPlayer: true
   # An auction expire if it is older than NumberDaysExpiration
@@ -99,6 +103,14 @@ Options:
   AcceptDamagedItems: false
   # Radius around the sign an 'AllowedLinkBlock' can be linked
   RadiusLinkBlock: 1
+  # When an admin removes an auction of other players, define if the admin get the items or if they are destroyed
+  AdminRemoveAuctionGetItems: true
+  # Define if the view that display auctions of last n hours must be displayed
+  EnableLastAuctions: true
+  # Define the number of hours used to display last auctions in LastAuctions interface
+  LastAuctionsHours: 24
+  # Define the number of days to analyze for average of advice price on choice price view
+  AdvicePriceDays: 30
 ```
 
 ***
@@ -203,7 +215,6 @@ ItemsBlacklist:
   - minecraft:structure_block
   - minecraft:structure_void
   - minecraft:jigsaw
-  - minecraft:suspicious_stew
 ```
 
 ***
@@ -216,12 +227,17 @@ You can configure all items used inside interfaces. Interfaces items are called 
 Interfaces:
   # Warning interface messages are represented by flashing item alternating Background this item
   Warn: minecraft:red_stained_glass_pane
+  # Backgrounds for interfaces
+  Backgrounds:
+    Default: minecraft:black_stained_glass_pane
+    Admin: minecraft:light_blue_stained_glass_pane
   # All others buttons used inside interface are defined here
   Buttons:
-    Background: minecraft:black_stained_glass_pane
     NewAuction: minecraft:nether_star
     CreateAuction: minecraft:nether_star
     BuyAuction: minecraft:nether_star
+    AdminRemoveAuction: minecraft:red_wool
+    AdminSeePlayerAuctions: minecraft:player_head
     RenewAuction: minecraft:orange_wool
     UndoAuction: minecraft:red_wool
     RenewEveryAuction: minecraft:orange_wool
@@ -233,11 +249,14 @@ Interfaces:
     Money: minecraft:gold_ingot
     GlobalView: minecraft:enchanted_book
     Search: minecraft:hopper
+    SearchItemDrop: minecraft:grass_block
+    SearchItemText: minecraft:paper
+    SearchByPlayer: minecraft:player_head
     ViewByCategory: minecraft:compass
     ViewByPlayer: minecraft:chest
     ViewByLastCreated: minecraft:apple
     AuctionSide: minecraft:blue_stained_glass_pane
-    AuctionMiddle: minecraft:stained_glass_pane
+    AuctionMiddle: minecraft:white_stained_glass_pane
     GlobalShop: minecraft:ender_chest
     AuctionShop: minecraft:shulker_box
     AdminShop: minecraft:chest
@@ -248,17 +267,21 @@ Interfaces:
     NumPage: minecraft:book
     MaxInOne: minecraft:orange_stained_glass_pane
     MaxRepeat: minecraft:orange_stained_glass_pane
+    RepeatIncrease: minecraft:purple_stained_glass_pane
+    RepeatDecrease: minecraft:light_blue_stained_glass_pane
     InProgressAuction: minecraft:book
     ExpiredAuction: minecraft:book
     SoldAuction: minecraft:book
     BoughtAuction: minecraft:book
     CanceledAuction: minecraft:book
     FreePrice: minecraft:lime_stained_glass_pane
-    CircleSetItem: "minecraft:lime_stained_glass_pane"
-    CircleUnsetItem: "minecraft:blue_stained_glass_pane"
-    YesButton: "minecraft:lime_wool"
-    NoButton: "minecraft:red_wool"
-    Question: "minecraft:redstone_torch"
+    CircleSetItem: minecraft:lime_stained_glass_pane
+    CircleUnsetItem: minecraft:blue_stained_glass_pane
+    YesButton: minecraft:lime_wool
+    NoButton: minecraft:red_wool
+    Question: minecraft:redstone_torch
+    LastAuctions: minecraft:clock
+    AdvicePriceInfo: minecraft:name_tag
 ```
 
 ***
@@ -329,4 +352,6 @@ Ranking:
       MaxAuctionByPlayer: 100
       # Property that override default property for player with this rank
       MaxGlobalShopByPlayer: 1
+      # An auction expire if it is older than NumberDaysExpiration
+      NumberDaysExpiration: 14
 ```
