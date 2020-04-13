@@ -23,3 +23,8 @@ For 1.13:
 For 1.14:
 * [config.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.14/config.yml)
 * [categories.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.14/categories.yml)
+
+For 1.15:
+* [config.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.15/config.yml)
+* [categories.yml](https://github.com/EpiCanard/GlobalMarketChest/blob/master/src/main/resources/1.15/categories.yml)
+
