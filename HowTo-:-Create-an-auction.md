@@ -37,7 +37,7 @@ In this last example, if you have already 49 active auctions you will can create
 
 This feature can be disable with config variable [`Options.EnableRepeatOneByOne`](./Resources-:-config.yml#options)
 
-You will have two buttons one above the other (with + and -), it allow to repeat the current auction the number of time you want.
+You will have two buttons one above the other (button + and -), it allow to repeat the current auction the number of time you want.
 
 >_Example: You dropped 33 Stone and you have 168 Stone in your inventory. When you will click two times on button +, it will create 3 auctions of 33 items._\
 In this last example, if you have already 49 active auctions you will can create only one auction to not exceed limit of 50 auctions.
