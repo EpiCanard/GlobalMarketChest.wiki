@@ -1,6 +1,7 @@
 **Summary :**
 * [Language](#language)
 * [Storage](#storage)
+* [Multi Server](#multi-server)
 * [Options](#options)
 * [Log](#log)
 * [Shop Worlds](#shop-worlds)
@@ -63,6 +64,22 @@ When the server start if they don't exist, the plugin will create 2 tables : *\<
 
 ***
 
+## Multi Server
+
+You can configure multi server features inside this section.
+MultiServer need the plugin `MysqlPlayerDataBridge` to synchronize money between servers.
+If you use GlobalMarketChest on multiple servers you must have a ServerName different per server
+
+```YAML
+MultiServer:
+  # Name of server to assign to shops
+  ServerName: "default"
+  # Enable support of MysqlPlayerDataBridge to sync money exchange
+  MysqlPlayerDataBridgeSupport: true
+```
+
+***
+
 ## Options
 
 You can configure some features of the server in the config variable *Options*.
@@ -75,7 +92,7 @@ Options:
   EnableMaxInOne: true
   # Define if the button MaxRepeat in CreateAuction view must be here
   EnableMaxRepeat: true
-  # Define if the buttons to repeat the auction one by one in CreateAuction view must be here (RepeatIncresae and RepeatDecrease)
+  # Define if the buttons to repeat the auction one by one in CreateAuction view must be here (RepeatIncrease and RepeatDecrease)
   EnableRepeatOneByOne: true
   # Define if a player can find similar auctions with drag and drop on category view
   EnableSimilarAuctions: true
@@ -89,17 +106,8 @@ Options:
   LimitGlobalShopByPlayer: false
   # Define the max globalshop a player can create. To works, player must have permission: globalmarketchest.globalshop.createshop
   MaxGlobalShopByPlayer: 1
-  # Broadcast a message inside the current world when a player buy an auction
-  BroadcastInsideWorld: true
-  # Send a message (number of sold auctions) to player when join a server
-  MessageLoginSoldAuctions: true
-  # Notify the player everywhere on the server when a player buy one of his auctions
-  NotifyPlayer: true
   # An auction expire if it is older than NumberDaysExpiration
   NumberDaysExpiration: 7
-  # -1 to ignore purge else specific a number of days to purge database every n days
-  # NOT YET SUPPORTED
-  PurgeInterval: 30
   # Define if the player can create auctions with an item damaged
   AcceptDamagedItems: false
   # Radius around the sign an 'AllowedLinkBlock' can be linked
@@ -110,8 +118,24 @@ Options:
   EnableLastAuctions: true
   # Define the number of hours used to display last auctions in LastAuctions interface
   LastAuctionsHours: 24
-  # Define the number of days to analyze for average of advice price on choice price view
-  AdvicePriceDays: 30
+  # Contains configs about advice price
+  AdvicePrice:
+    # Define the type of analyze to use for advice price. Possible values: all, in_progress, finished
+    Analyze: "all"
+    # Define the number of days to analyze for average of advice price on choice price view
+    Days: 30
+  # Allow to see content of shulker when a player want to buy it
+  SeeShulkerBoxContent: true
+  # Contains configs about broadcasted message when player create or buy an auction
+  Broadcast:
+    # Broadcast a message inside the current world when a player create an auction
+    CreationInsideWorld: true
+    # Broadcast a message inside the current world when a player buy an auction
+    BuyInsideWorld: true
+    # Send a message (number of sold auctions) to player when join a server
+    MessageLoginSoldAuctions: true
+    # Notify the player everywhere on the server when a player buy one of his auctions
+    NotifyPlayer: true
 ```
 
 ***
@@ -174,6 +198,8 @@ When you create an auction you have price ranges. Those ranges can be configure 
 
 ```YAML
 Price:
+  # Limit the price an item can be sold (generate the file price-limits.yml to configure the price by item)
+  LimitPriceChoice: false
   # Define if the button "Free" must be place dynamically at the end of the line or at a fixed position
   DynamicFreePosition: true
   # All price ranges value, you can have maximum 9 ranges (chest width)
@@ -201,21 +227,27 @@ Price:
 
 ## Items Blacklist
 
-You can choose which items you don't want them to be sold. This configuration is done in configuration variable `ItemsBlacklist`.
+You can choose which items you don't want them to be sold. This configuration is done in configuration variable `ItemsBlacklist.Items`.
+You can also block items that contains a specific description with `ItemsBlacklist.Lores`.
 
 ```YAML
 # Items that can't be sold
 ItemsBlacklist:
-  - minecraft:barrier
-  - minecraft:chain_command_block
-  - minecraft:command_block
-  - minecraft:command_block_minecart
-  - minecraft:debug_stick
-  - minecraft:knowledge_book
-  - minecraft:repeating_command_block
-  - minecraft:structure_block
-  - minecraft:structure_void
-  - minecraft:jigsaw
+  # MinecraftKeys of items blacklisted
+  Items:
+    - minecraft:barrier
+    - minecraft:chain_command_block
+    - minecraft:command_block
+    - minecraft:command_block_minecart
+    - minecraft:debug_stick
+    - minecraft:knowledge_book
+    - minecraft:repeating_command_block
+    - minecraft:structure_block
+    - minecraft:structure_void
+    - minecraft:jigsaw
+  # Lores of items blacklisted
+  Lores:
+    # - "Can't sell"
 ```
 
 ***
@@ -283,6 +315,7 @@ Interfaces:
     Question: minecraft:redstone_torch
     LastAuctions: minecraft:clock
     AdvicePriceInfo: minecraft:name_tag
+    SeeShulkerBoxContent: minecraft:shulker_shell
 ```
 
 ***
