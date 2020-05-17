@@ -10,7 +10,7 @@ The plugin contains some resources files listed below :
 
 ### Configs :
 [Wiki - Config](./Resources-:-config.yml)\
-[Wiki - Categories](./Resources-:-categories.yml)
+[Wiki - Categories](./Resources-:-categories.yml)\
 [Wiki - Price-limits.yml](./Resources-:-price-limits.yml)
 
 For 1.12:
