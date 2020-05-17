@@ -9,4 +9,5 @@
 * [Resources](./Resources)
   * [Config.yml](./Resources-:-config.yml)
   * [Categories.yml](./Resources-:-categories.yml)
+  * [Price-limits.yml](./Resources-:-price-limits.yml)
 * [FAQ](./FAQ)
