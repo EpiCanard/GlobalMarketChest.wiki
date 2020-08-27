@@ -11,3 +11,8 @@
   * [Categories.yml](./Resources-:-categories.yml)
   * [Price-limits.yml](./Resources-:-price-limits.yml)
 * [FAQ](./FAQ)
+------
+[![Discord](https://img.shields.io/discord/532221325746634771.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/TndZcuy)
+[![Last Release](https://img.shields.io/github/v/release/EpiCanard/GlobalMarketChest)](https://github.com/EpiCanard/GlobalMarketChest/releases/latest)
+[![Spigot](https://img.shields.io/spiget/version/64921?color=%23ed8106%20&label=Spigot)](https://www.spigotmc.org/resources/globalmarketchest-gui-shop-plugin.64921/updates)
+
