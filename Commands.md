@@ -120,5 +120,5 @@ PlayerOnly: false
 
 
 **Parameter :**
-* active : Only auction in progress or expired are update
-* all : All auctions are update even auctions inside history
+* active : Only auction in progress or expired are updated
+* all : All auctions are updated even auctions inside history
