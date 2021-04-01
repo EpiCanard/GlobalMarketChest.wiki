@@ -20,14 +20,22 @@ The plugin has language files, they are stored inside jar and extracted when you
 ```YAML
 # Possible values : lang-fr_FR.yml, lang-en_US.yml, lang-zh_CN.yml,
 # lang-de_DE.yml, lang-pl_PL.yml, lang-tr_TR.yml, lang-ru_RU.yml
-General:
-  Lang: "lang-fr_FR.yml"
+Lang: "lang-fr_FR.yml"
 ```
 
 _NB : For now the plugin support french, english, chinese, german, polish, turkish and russian. If you want add language don't hesitate to open a pull request with your new language file. You can find available language files [here](https://github.com/EpiCanard/GlobalMarketChest/tree/master/src/main/resources/langs)_
 
 ***
 
+## Metrics
+
+The plugin has metrics to know you a little more, because the only metrics I have today is a number of download.
+You still can disable this feature.
+
+```YAML
+# Defines if metrics are sent to Bstats. It helps me to know you a little more :)
+Metrics: true
+```
 ## Storage
 
 Everything needed to connect to database is available in config variable *Storage*.
@@ -139,10 +147,20 @@ Options:
     CreationInsideWorld: true
     # Broadcast a message inside the current world when a player buy an auction
     BuyInsideWorld: true
-    # Send a message (number of sold auctions) to player when join a server
-    MessageLoginSoldAuctions: true
+    # Send a message to the player on join to the server
+    LoginMessage:
+      # Send the number of sold auctions
+      SoldAuctions: true
+      # Send the number of expired auctions
+      ExpiredAuctions: true
     # Notify the player everywhere on the server when a player buy one of his auctions
     NotifyPlayer: true
+  # Config about anonymous auctions
+  Anonymous:
+    # Define if Seller name must be hide (anonymous)
+    Seller: false
+    # Define if Buyer name must be hide (anonymous)
+    Buyer: false
 ```
 
 ***
@@ -321,6 +339,8 @@ Interfaces:
     NoButton: minecraft:red_wool
     Question: minecraft:redstone_torch
     LastAuctions: minecraft:clock
+    LastCreatedAuctions: minecraft:clock
+    LastBoughtAuctions: minecraft:compass
     AdvicePriceInfo: minecraft:name_tag
     SeeShulkerBoxContent: minecraft:shulker_shell
 ```
