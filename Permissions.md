@@ -11,6 +11,10 @@ globalmarketchest.*
 
 In this section you will find all permissions for globalshop actions (create/open shop, buy/sell auctions).
 
+### Generic permissions
+
+These permissions will apply to every shop.
+
 ```YAML
 # Can create or use a globalshop
 globalmarketchest.globalshop.*
@@ -27,6 +31,22 @@ globalmarketchest.globalshop.createauction
 # Can create buy an auction
 globalmarketchest.globalshop.buyauction
 ```
+
+### Per shop permissions
+
+These permissions will apply only to one shop. Keep in mind that generic permissions will always have an higher rank.
+
+```YAML
+# Can open shop
+globalmarketchest.globalshop.<shop_GroupName>.openshop
+
+# Can create an auction
+globalmarketchest.globalshop.<shop_GroupName>.createauction
+
+# Can create buy an auction
+globalmarketchest.globalshop.<shop_GroupName>.buyauction
+```
+For example: `globalmarketchest.globalshop.Shop_JqeMw.createauction`
 
 ## Permissions for commands
 
@@ -84,4 +104,7 @@ globalmarketchest.admin.commands.close
 
 # Can use fix command
 globalmarketchest.admin.commands.fix
+
+# Display a message on login if there is a new version of GMC available
+globalmarketchest.admin.newversion
 ```
