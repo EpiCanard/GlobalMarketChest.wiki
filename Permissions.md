@@ -38,13 +38,13 @@ These permissions will apply only to one shop. Keep in mind that generic permiss
 
 ```YAML
 # Can open shop
-globalmarketchest.globalshop.<shop_GroupName>.openshop
+globalmarketchest.globalshop.<GroupName>.openshop
 
 # Can create an auction
-globalmarketchest.globalshop.<shop_GroupName>.createauction
+globalmarketchest.globalshop.<GroupName>.createauction
 
 # Can create buy an auction
-globalmarketchest.globalshop.<shop_GroupName>.buyauction
+globalmarketchest.globalshop.<GroupName>.buyauction
 ```
 For example: `globalmarketchest.globalshop.Shop_JqeMw.createauction`
 
