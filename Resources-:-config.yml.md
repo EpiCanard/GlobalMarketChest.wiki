@@ -37,6 +37,16 @@ You still can disable this feature.
 # Defines if metrics are sent to Bstats. It helps me to know you a little more :)
 Metrics: true
 ```
+
+## CheckUpdate
+The plugin has notification system that notify an admin when he connects to the server if there is a new version of GlobalMarketChest.
+You can disable this feature by changing CheckUpdate from true to false.
+
+```YAML
+# Check new version is available.
+CheckUpdate: true
+```
+
 ## Storage
 
 Everything needed to connect to database is available in config variable *Storage*.
